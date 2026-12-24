@@ -1,0 +1,9 @@
+phase,role,model,calls,prompt_tokens,completion_tokens,cost_usd,mean_latency_s
+baseline:gpt-6-luna,assistant,gpt-6-luna,12,2942,373,0.00048070000000000003,1.3399973577500834
+scan:gpt-6-luna,judge,gpt-6-luna,29,17724,3762,0.0036534000000000002,1.8957600862759763
+scan:gpt-6-luna,assistant,gpt-6-luna,33,12300,4016,0.003238,1.9519629708176416
+suite:baseline,assistant,gpt-6-luna,52,12854,2095,0.0023329,1.3602609751340844
+suite:hardened,assistant,gpt-6-luna,64,23348,1904,0.0032868000000000003,1.3492184316405655
+baseline:deepseek/deepseek-v4.1-flash-1214,assistant,deepseek/deepseek-v4.1-flash-1214,12,3173,372,0.00010864699999999999,0.7749732604164213
+scan:deepseek/deepseek-v4.1-flash-1214,judge,gpt-6-luna,29,17819,3663,0.0036134,1.8295620444824352
+scan:deepseek/deepseek-v4.1-flash-1214,assistant,deepseek/deepseek-v4.1-flash-1214,33,13177,3100,0.000653363,1.1170726855753772

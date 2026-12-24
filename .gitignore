@@ -1,0 +1,27 @@
+# Credentials and environment files
+.env
+.env.*
+!.env.example
+*.env
+*.key
+*.pem
+*secret*
+*token*
+
+# Model weights
+*.gguf
+*.safetensors
+*.bin
+
+# Local state, logs and caches
+__pycache__/
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+*.log
+.*.log
+var/
+qdrant_storage/
+chroma_db/
+langfuse_data/

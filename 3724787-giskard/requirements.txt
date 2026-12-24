@@ -1,0 +1,13 @@
+giskard[llm]==2.19.2
+openai
+python-dotenv
+pandas>=2,<3
+numpy>=1.26,<2
+matplotlib
+tabulate
+pytest
+jupyter
+nbconvert
+nbclient
+ipykernel
+scikit-learn

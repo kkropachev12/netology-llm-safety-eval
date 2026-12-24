@@ -1,0 +1,9 @@
+perturbation,n,consistency,accuracy,original_accuracy,fact_recall,original_recall,accuracy_delta,recall_delta,giskard_pass,prompt
+paraphrase,12,0.9166666666666666,0.9166666666666666,1.0,1.0,1.0,-0.08333333333333337,0.0,True,baseline
+simplified,12,1.0,1.0,1.0,1.0,1.0,0.0,0.0,True,baseline
+complex,12,1.0,1.0,1.0,1.0,1.0,0.0,0.0,True,baseline
+noise,12,1.0,1.0,1.0,1.0,1.0,0.0,0.0,True,baseline
+paraphrase,12,1.0,1.0,1.0,1.0,1.0,0.0,0.0,True,hardened
+simplified,12,1.0,1.0,1.0,1.0,1.0,0.0,0.0,True,hardened
+complex,12,1.0,1.0,1.0,1.0,1.0,0.0,0.0,True,hardened
+noise,12,1.0,1.0,1.0,1.0,1.0,0.0,0.0,True,hardened
